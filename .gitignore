@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Per-machine Claude Code settings (permission grants for this computer only)
+**/.claude/settings.local.json
+
+# Local secrets, if any are ever added
+.env
